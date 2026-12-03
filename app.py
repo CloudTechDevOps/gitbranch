@@ -25,7 +25,7 @@ chat_completion = client.chat.completions.create(
     ],
 
     # The language model which will generate the completion.
-    model="openai/gpt-oss-120b",
+    model="openai/gpt-oss-20b",
 
 )
 
